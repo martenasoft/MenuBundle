@@ -1,0 +1,19 @@
+{
+    "name": "martenasoft/menu_bundle",
+    "description": "MartenaSoft MenuBundle",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "MartenaSoft\\MenuBundle\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "MartenaSoft",
+            "email": "martena.soft@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {}
+}
